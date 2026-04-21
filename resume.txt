@@ -1,0 +1,40 @@
+MAYANK'S RESUME - PLACEHOLDER
+
+BTech CSE | 3rd Year
+XYZ University
+Email: mayank63109@gmail.com
+Phone: +91 9876543210
+LinkedIn: linkedin.com/in/mayank
+GitHub: github.com/mayank
+
+EDUCATION
+-------------------
+BTech Computer Science Engineering
+XYZ University, 2022-2026
+CGPA: 8.9/10
+
+SKILLS
+-------------------
+Languages: JavaScript, Python, C++, Java
+Frameworks: React, Node.js, Flask
+Tools: Git, MongoDB, DSA, ML Basics
+
+PROJECTS
+-------------------
+1. E-commerce Website (MERN Stack)
+2. AI Chatbot (Python + NLTK)
+3. Task Manager (React + LocalStorage)
+4. Weather Dashboard (API + Charts)
+
+EXPERIENCE
+-------------------
+Web Dev Intern, ABC Tech (May-Jul 2024)
+
+ACHIEVEMENTS
+-------------------
+- Solved 50+ LeetCode problems
+- Hackathon Winner 2024
+- Open Source Contributor
+
+---
+*Replace this with your real PDF resume and update download link in index.html*
